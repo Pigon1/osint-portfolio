@@ -2,7 +2,7 @@
 
 # OSINT Portfolio
 
-Anonymized reports from my OSINT cases: company owner search and executive checks. All data was collected from open sources only.
+Anonymized reports from my OSINT cases: company owner search, executive checks, candidate checks and counterparty due diligence. All data was collected from open sources only.
 
 Reports are in Ukrainian. Each case starts with a short summary in English and has a PDF version in its folder.
 
@@ -12,6 +12,8 @@ Reports are in Ukrainian. Each case starts with a short summary in English and h
 | --- | --- | --- | --- |
 | 01 | [Owner search](./cases/01-owner-search/) | Find the owner of a factory and a contact to reach him | Company registries, beneficiaries, public tenders, contact checks |
 | 02 | [Executive check](./cases/02-executive-check/) | Confirm a branch director and test a namesake hypothesis | Registries, cross-checking sources, face search |
+| 03 | [Candidate check](./cases/03-candidate-check/) | Check a job candidate by name, phones and e-mail | Caller ID apps, messengers, nickname search, social media analysis |
+| 04 | [Counterparty due diligence](./cases/04-due-diligence/) | Check a company as a potential counterparty | Registry aggregators, financial statements, VAT and enforcement registries, court decisions |
 
 ## Methodology
 
